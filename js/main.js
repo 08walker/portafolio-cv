@@ -43,7 +43,7 @@
         }, { passive: true });
 
         /* ---------- Link activo en el navbar ---------- */
-        var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link[href^="#"]'));
+        var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link[href^="#"]:not([href="#"])'));
         var sections = links
             .map(function (link) { return document.querySelector(link.getAttribute('href')); })
             .filter(Boolean);
@@ -64,13 +64,19 @@
         }
 
         /* ---------- Cerrar el menú móvil al navegar ---------- */
-        document.querySelectorAll('#navbarNav .nav-link').forEach(function (link) {
-            link.addEventListener('click', function () {
-                var collapse = document.getElementById('navbarNav');
-                if (collapse && collapse.classList.contains('show') && window.bootstrap) {
-                    window.bootstrap.Collapse.getOrCreateInstance(collapse).hide();
-                }
-            });
+        function closeMobileMenu() {
+            var collapse = document.getElementById('navbarNav');
+            if (collapse && collapse.classList.contains('show') && window.bootstrap) {
+                window.bootstrap.Collapse.getOrCreateInstance(collapse).hide();
+            }
+        }
+
+        document.querySelectorAll('#navbarNav .nav-link:not(.dropdown-toggle)').forEach(function (link) {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        document.querySelectorAll('#navbarNav .lang-option').forEach(function (link) {
+            link.addEventListener('click', closeMobileMenu);
         });
 
         /* ---------- Volver arriba ---------- */
@@ -144,41 +150,53 @@
 
         /* ---------- Efecto de escritura en el subtítulo ---------- */
         var typedEl = document.getElementById('typed');
-        var roles = [
-            'Full Stack Developer',
-            'Especialista en Laravel / PHP',
-            'Arquitectura Backend & REST APIs',
-            'E-commerce y Sistemas Administrativos'
-        ];
+        var typingToken = 0;
 
-        if (typedEl) {
+        function getRoles() {
+            var lang = (window.CV_I18N && window.CV_I18N.currentLang) || 'es';
+            var dict = window.CV_I18N && window.CV_I18N.translations[lang];
+            return (dict && dict.hero && dict.hero.roles) || ['Full Stack Developer'];
+        }
+
+        function startTyping() {
+            if (!typedEl) return;
+
+            var roles = getRoles();
+            var token = ++typingToken;
+
             if (reduceMotion) {
                 typedEl.textContent = roles[0];
-            } else {
-                var roleIndex = 0;
-                var charIndex = 0;
-                var deleting = false;
-
-                (function type() {
-                    var word = roles[roleIndex];
-
-                    charIndex += deleting ? -1 : 1;
-                    typedEl.textContent = word.substring(0, charIndex);
-
-                    var delay = deleting ? 35 : 70;
-
-                    if (!deleting && charIndex === word.length) {
-                        deleting = true;
-                        delay = 1800;
-                    } else if (deleting && charIndex === 0) {
-                        deleting = false;
-                        roleIndex = (roleIndex + 1) % roles.length;
-                        delay = 350;
-                    }
-
-                    setTimeout(type, delay);
-                })();
+                return;
             }
+
+            var roleIndex = 0;
+            var charIndex = 0;
+            var deleting = false;
+
+            (function type() {
+                if (token !== typingToken) return; // idioma cambiado: detener este ciclo
+
+                var word = roles[roleIndex];
+
+                charIndex += deleting ? -1 : 1;
+                typedEl.textContent = word.substring(0, charIndex);
+
+                var delay = deleting ? 35 : 70;
+
+                if (!deleting && charIndex === word.length) {
+                    deleting = true;
+                    delay = 1800;
+                } else if (deleting && charIndex === 0) {
+                    deleting = false;
+                    roleIndex = (roleIndex + 1) % roles.length;
+                    delay = 350;
+                }
+
+                setTimeout(type, delay);
+            })();
         }
+
+        startTyping();
+        document.addEventListener('cv:langchange', startTyping);
     });
 })();

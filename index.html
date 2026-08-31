@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>David Cruz López - Full Stack Developer</title>
     <meta name="author" content="David Cruz López">
-    <meta name="description" content="Curriculum Vitae de David Cruz López, Full Stack Developer especializado en Laravel, PHP y MySQL.">
+    <meta name="description" content="Curriculum Vitae de David Cruz López, Full Stack Developer especializado en Laravel, PHP y MySQL." data-i18n-attr-content="meta.description">
     <link href="icon.ico" rel="icon">
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
@@ -24,18 +24,28 @@
     <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
         <div class="container">
             <a class="navbar-brand" href="#home">DCL<span class="brand-dot">.</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Menú">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Menú" data-i18n-attr-aria-label="a11y.menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
             <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">Sobre Mí</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Habilidades</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experiencia</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Proyectos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#education">Formación</a></li>
-                    <li class="nav-item"><a class="nav-link nav-cta" href="mailto:davicruzlopez@gmail.com">Contacto</a></li>
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home" data-i18n="nav.home">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="nav.about">Sobre Mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="nav.skills">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience" data-i18n="nav.experience">Experiencia</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="nav.projects">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education" data-i18n="nav.education">Formación</a></li>
+                    <li class="nav-item dropdown lang-switcher">
+                        <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-translate"></i> <span id="currentLangLabel">ES</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+                            <li><a class="dropdown-item lang-option" href="#" data-lang="es">Español</a></li>
+                            <li><a class="dropdown-item lang-option" href="#" data-lang="en">English</a></li>
+                            <li><a class="dropdown-item lang-option" href="#" data-lang="fr">Français</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link nav-cta" href="mailto:davicruzlopez@gmail.com" data-i18n="nav.contact">Contacto</a></li>
                 </ul>
             </div>
         </div>
@@ -47,12 +57,12 @@
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-9 hero-content">
-                    <p class="hero-eyebrow"><span class="status-dot"></span>Disponible para nuevos proyectos</p>
-                    <h1>Hola, soy <span class="hl">David Cruz López</span></h1>
+                    <p class="hero-eyebrow"><span class="status-dot"></span><span data-i18n="hero.available">Disponible para nuevos proyectos</span></p>
+                    <h1><span data-i18n="hero.greeting">Hola, soy</span> <span class="hl">David Cruz López</span></h1>
                     <p class="subtitle">
                         <span class="typed" id="typed"></span><span class="caret" aria-hidden="true"></span>
                     </p>
-                    <p class="hero-text">
+                    <p class="hero-text" data-i18n-html="hero.text">
                         Ingeniero Informático con sólida experiencia en el desarrollo de aplicaciones web escalables
                         y robustas, especializado en el ecosistema <strong>Laravel / PHP</strong>. Diseño arquitecturas
                         backend, REST APIs y soluciones completas Full Stack para e-commerce, logística, turismo y
@@ -60,14 +70,14 @@
                     </p>
                     <div class="hero-buttons">
                         <a href="mailto:davicruzlopez@gmail.com" class="btn-custom btn-primary-custom">
-                            <i class="bi bi-envelope-fill"></i> Contáctame
+                            <i class="bi bi-envelope-fill"></i> <span data-i18n="hero.btnContact">Contáctame</span>
                         </a>
                         <a href="#projects" class="btn-custom btn-outline-custom">
-                            <i class="bi bi-collection"></i> Ver Proyectos
+                            <i class="bi bi-collection"></i> <span data-i18n="hero.btnProjects">Ver Proyectos</span>
                         </a>
                     </div>
                     <ul class="hero-meta">
-                        <li><i class="bi bi-geo-alt-fill"></i> La Habana, Cuba</li>
+                        <li><i class="bi bi-geo-alt-fill"></i> <span data-i18n="hero.location">La Habana, Cuba</span></li>
                         <li><i class="bi bi-envelope-fill"></i> <a href="mailto:davicruzlopez@gmail.com">davicruzlopez@gmail.com</a></li>
                         <li><i class="bi bi-linkedin"></i> <a href="https://www.linkedin.com/in/david-cruz-l%C3%B3pez-006731124" target="_blank" rel="noopener">LinkedIn</a></li>
                         <li><i class="bi bi-github"></i> <a href="https://github.com/08walker" target="_blank" rel="noopener">GitHub</a></li>
@@ -75,34 +85,34 @@
                 </div>
             </div>
         </div>
-        <a href="#about" class="scroll-hint" aria-label="Bajar"><i class="bi bi-chevron-down"></i></a>
+        <a href="#about" class="scroll-hint" aria-label="Bajar" data-i18n-attr-aria-label="a11y.scrollDown"><i class="bi bi-chevron-down"></i></a>
     </section>
 
     <!-- About Section -->
     <section id="about" class="about-section">
         <div class="container">
             <div class="section-title reveal">
-                <span class="eyebrow">Perfil</span>
-                <h2>Sobre Mí</h2>
+                <span class="eyebrow" data-i18n="about.eyebrow">Perfil</span>
+                <h2 data-i18n="about.title">Sobre Mí</h2>
             </div>
             <div class="row align-items-center g-4">
                 <div class="col-lg-6 reveal">
-                    <p class="lead">Desarrollador Full Stack graduado de Ingeniería Informática en la Universidad Tecnológica de La Habana «José Antonio Echeverría» (CUJAE).</p>
-                    <p>Me especializo en el desarrollo web con <strong>Laravel</strong>, trabajando con PHP, MySQL, JavaScript, CSS y HTML. Mi pasión es el backend: el diseño de arquitecturas, la modelación de datos y las APIs que sostienen cualquier plataforma seria.</p>
-                    <p>He construido e-commerce con pasarelas de pago (Clip, Stripe, PayPal, Zelle), sistemas de reservas y facturación para turismo, plataformas logísticas de transporte y paneles administrativos con roles, permisos y auditoría. Antes de dedicarme por completo al desarrollo trabajé como analista agroindustrial, experiencia que me dio una perspectiva muy práctica sobre optimización de procesos y toma de decisiones basada en datos.</p>
+                    <p class="lead" data-i18n="about.lead">Desarrollador Full Stack graduado de Ingeniería Informática en la Universidad Tecnológica de La Habana «José Antonio Echeverría» (CUJAE).</p>
+                    <p data-i18n-html="about.p1">Me especializo en el desarrollo web con <strong>Laravel</strong>, trabajando con PHP, MySQL, JavaScript, CSS y HTML. Mi pasión es el backend: el diseño de arquitecturas, la modelación de datos y las APIs que sostienen cualquier plataforma seria.</p>
+                    <p data-i18n="about.p2">He construido e-commerce con pasarelas de pago (Clip, Stripe, PayPal, Zelle), sistemas de reservas y facturación para turismo, plataformas logísticas de transporte y paneles administrativos con roles, permisos y auditoría. Antes de dedicarme por completo al desarrollo trabajé como analista agroindustrial, experiencia que me dio una perspectiva muy práctica sobre optimización de procesos y toma de decisiones basada en datos.</p>
 
                     <div class="stats-row">
                         <div class="stat">
                             <span class="stat-num" data-count="9">0</span><span class="stat-plus">+</span>
-                            <p>Años de experiencia</p>
+                            <p data-i18n="about.stat1">Años de experiencia</p>
                         </div>
                         <div class="stat">
                             <span class="stat-num" data-count="12">0</span><span class="stat-plus">+</span>
-                            <p>Proyectos entregados</p>
+                            <p data-i18n="about.stat2">Proyectos entregados</p>
                         </div>
                         <div class="stat">
                             <span class="stat-num" data-count="4">0</span><span class="stat-plus"></span>
-                            <p>Pasarelas de pago integradas</p>
+                            <p data-i18n="about.stat3">Pasarelas de pago integradas</p>
                         </div>
                     </div>
                 </div>
@@ -112,28 +122,28 @@
                             <div class="skill-item reveal">
                                 <i class="bi bi-code-slash"></i>
                                 <h5>Backend</h5>
-                                <p>Laravel, PHP, REST APIs, arquitectura MVC y capa de servicios</p>
+                                <p data-i18n="about.skill1.desc">Laravel, PHP, REST APIs, arquitectura MVC y capa de servicios</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="skill-item reveal">
                                 <i class="bi bi-palette"></i>
                                 <h5>Frontend</h5>
-                                <p>HTML5, CSS3, JavaScript, Bootstrap, jQuery</p>
+                                <p data-i18n="about.skill2.desc">HTML5, CSS3, JavaScript, Bootstrap, jQuery</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="skill-item reveal">
                                 <i class="bi bi-database"></i>
-                                <h5>Bases de Datos</h5>
-                                <p>MySQL, diseño y optimización de esquemas relacionales</p>
+                                <h5 data-i18n="about.skill3.title">Bases de Datos</h5>
+                                <p data-i18n="about.skill3.desc">MySQL, diseño y optimización de esquemas relacionales</p>
                             </div>
                         </div>
                         <div class="col-md-6">
                             <div class="skill-item reveal">
                                 <i class="bi bi-credit-card-2-front"></i>
-                                <h5>Pagos</h5>
-                                <p>Clip, Stripe, PayPal, Zelle y webhooks idempotentes</p>
+                                <h5 data-i18n="about.skill4.title">Pagos</h5>
+                                <p data-i18n="about.skill4.desc">Clip, Stripe, PayPal, Zelle y webhooks idempotentes</p>
                             </div>
                         </div>
                     </div>
@@ -147,14 +157,14 @@
         <div class="container">
             <div class="section-title reveal">
                 <span class="eyebrow">Stack</span>
-                <h2>Habilidades</h2>
+                <h2 data-i18n="skills.title">Habilidades</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-3 col-md-6">
                     <div class="stack-card reveal">
                         <div class="stack-head"><i class="bi bi-hdd-stack"></i><h5>Backend</h5></div>
                         <ul class="chip-list">
-                            <li>Laravel</li><li>PHP</li><li>REST APIs</li><li>Arquitectura Backend</li><li>Webhooks</li>
+                            <li>Laravel</li><li>PHP</li><li>REST APIs</li><li data-i18n="skills.backend.chip4">Arquitectura Backend</li><li>Webhooks</li>
                         </ul>
                     </div>
                 </div>
@@ -168,15 +178,15 @@
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="stack-card reveal">
-                        <div class="stack-head"><i class="bi bi-database-check"></i><h5>Datos</h5></div>
+                        <div class="stack-head"><i class="bi bi-database-check"></i><h5 data-i18n="skills.data.title">Datos</h5></div>
                         <ul class="chip-list">
-                            <li>MySQL</li><li>Diseño de BD</li><li>Optimización</li><li>Reportes y gráficos</li>
+                            <li>MySQL</li><li data-i18n="skills.data.chip2">Diseño de BD</li><li data-i18n="skills.data.chip3">Optimización</li><li data-i18n="skills.data.chip4">Reportes y gráficos</li>
                         </ul>
                     </div>
                 </div>
                 <div class="col-lg-3 col-md-6">
                     <div class="stack-card reveal">
-                        <div class="stack-head"><i class="bi bi-tools"></i><h5>Herramientas</h5></div>
+                        <div class="stack-head"><i class="bi bi-tools"></i><h5 data-i18n="skills.tools.title">Herramientas</h5></div>
                         <ul class="chip-list">
                             <li>Git</li><li>GitHub</li><li>Linux</li><li>Cloudflare</li><li>AdminLTE</li>
                         </ul>
@@ -185,18 +195,18 @@
             </div>
 
             <div class="specialties reveal">
-                <h5>Especialidades</h5>
+                <h5 data-i18n="skills.specialties.title">Especialidades</h5>
                 <div class="chip-cloud">
-                    <span>Desarrollo Full Stack</span>
-                    <span>Arquitectura Backend</span>
+                    <span data-i18n="skills.specialties.chip1">Desarrollo Full Stack</span>
+                    <span data-i18n="skills.specialties.chip2">Arquitectura Backend</span>
                     <span>E-commerce</span>
-                    <span>Sistemas Administrativos</span>
-                    <span>Sistemas Logísticos</span>
-                    <span>Gestión de Transporte</span>
+                    <span data-i18n="skills.specialties.chip4">Sistemas Administrativos</span>
+                    <span data-i18n="skills.specialties.chip5">Sistemas Logísticos</span>
+                    <span data-i18n="skills.specialties.chip6">Gestión de Transporte</span>
                     <span>APIs REST</span>
-                    <span>Automatización de Procesos</span>
-                    <span>Integración de Pasarelas de Pago</span>
-                    <span>Optimización de Bases de Datos</span>
+                    <span data-i18n="skills.specialties.chip8">Automatización de Procesos</span>
+                    <span data-i18n="skills.specialties.chip9">Integración de Pasarelas de Pago</span>
+                    <span data-i18n="skills.specialties.chip10">Optimización de Bases de Datos</span>
                 </div>
             </div>
         </div>
@@ -206,45 +216,45 @@
     <section id="experience" class="experience-section">
         <div class="container">
             <div class="section-title reveal">
-                <span class="eyebrow">Trayectoria</span>
-                <h2>Experiencia Profesional</h2>
+                <span class="eyebrow" data-i18n="experience.eyebrow">Trayectoria</span>
+                <h2 data-i18n="experience.title">Experiencia Profesional</h2>
             </div>
             <div class="timeline">
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <span class="badge-role">Full Stack Developer Freelance</span>
+                        <span class="badge-role" data-i18n="experience.item1.role">Full Stack Developer Freelance</span>
                         <h4>MKGC Group</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Noviembre 2025 - Actualidad</p>
-                        <p>Desarrollo independiente de plataformas web a medida bajo marca propia, gestionando proyectos en paralelo para distintos clientes.</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item1.date">Noviembre 2025 - Actualidad</span></p>
+                        <p data-i18n="experience.item1.desc">Desarrollo independiente de plataformas web a medida bajo marca propia, gestionando proyectos en paralelo para distintos clientes.</p>
 
                         <div class="subproject">
-                            <h6>viptotravel.com <span class="sub-date">Mayo 2026 - Actualidad</span></h6>
+                            <h6>viptotravel.com <span class="sub-date" data-i18n="experience.item1.sub1.date">Mayo 2026 - Actualidad</span></h6>
                             <ul>
-                                <li>Plataforma de reservas de excursiones y transfers para el Caribe desarrollada en Laravel 10.</li>
-                                <li>Módulo de cotización de transfers: gestión de flota, choferes, tipos de vehículo, tarifas por distancia y por hora.</li>
-                                <li>Sistema de facturación con múltiples ítems/servicios y generación de facturas y vouchers en PDF.</li>
-                                <li>Panel administrativo con roles y permisos (Spatie Laravel Permission) y registro de auditoría.</li>
+                                <li data-i18n="experience.item1.sub1.li1">Plataforma de reservas de excursiones y transfers para el Caribe desarrollada en Laravel 10.</li>
+                                <li data-i18n="experience.item1.sub1.li2">Módulo de cotización de transfers: gestión de flota, choferes, tipos de vehículo, tarifas por distancia y por hora.</li>
+                                <li data-i18n="experience.item1.sub1.li3">Sistema de facturación con múltiples ítems/servicios y generación de facturas y vouchers en PDF.</li>
+                                <li data-i18n="experience.item1.sub1.li4">Panel administrativo con roles y permisos (Spatie Laravel Permission) y registro de auditoría.</li>
                             </ul>
                         </div>
 
                         <div class="subproject">
-                            <h6>ebrumpa.brumpa.net <span class="sub-date">Febrero 2026 - Mayo 2026</span></h6>
+                            <h6>ebrumpa.brumpa.net <span class="sub-date" data-i18n="experience.item1.sub2.date">Febrero 2026 - Mayo 2026</span></h6>
                             <ul>
-                                <li>E-commerce de vendedor único para productos alimenticios, con arquitectura MVC y capa de servicios.</li>
-                                <li>Integración de múltiples pasarelas: Stripe Checkout (PCI compliant), PayPal, Zelle y pago contra entrega.</li>
-                                <li>Procesamiento idempotente de webhooks de Stripe para evitar duplicidad en cambios de estado de pedidos.</li>
-                                <li>Módulo de envíos con precios por municipio y seguimiento de paquetes.</li>
+                                <li data-i18n="experience.item1.sub2.li1">E-commerce de vendedor único para productos alimenticios, con arquitectura MVC y capa de servicios.</li>
+                                <li data-i18n="experience.item1.sub2.li2">Integración de múltiples pasarelas: Stripe Checkout (PCI compliant), PayPal, Zelle y pago contra entrega.</li>
+                                <li data-i18n="experience.item1.sub2.li3">Procesamiento idempotente de webhooks de Stripe para evitar duplicidad en cambios de estado de pedidos.</li>
+                                <li data-i18n="experience.item1.sub2.li4">Módulo de envíos con precios por municipio y seguimiento de paquetes.</li>
                             </ul>
                         </div>
 
                         <div class="subproject">
-                            <h6>tienda.mkgcgroup.com <span class="sub-date">Noviembre 2025 - Febrero 2026</span></h6>
+                            <h6>tienda.mkgcgroup.com <span class="sub-date" data-i18n="experience.item1.sub3.date">Noviembre 2025 - Febrero 2026</span></h6>
                             <ul>
-                                <li>E-commerce en Laravel para envío de productos a Cuba desde el exterior, con catálogo, carrito persistente y checkout geolocalizado (país / provincia / municipio / reparto).</li>
-                                <li>Integración de pagos con Clip y Zelle, con confirmación automática vía webhook.</li>
-                                <li>Panel administrativo (AdminLTE) con gestión de órdenes, productos, categorías, usuarios y gráficos de ingresos.</li>
-                                <li>Autenticación con Google OAuth y verificación de correo electrónico.</li>
+                                <li data-i18n="experience.item1.sub3.li1">E-commerce en Laravel para envío de productos a Cuba desde el exterior, con catálogo, carrito persistente y checkout geolocalizado (país / provincia / municipio / reparto).</li>
+                                <li data-i18n="experience.item1.sub3.li2">Integración de pagos con Clip y Zelle, con confirmación automática vía webhook.</li>
+                                <li data-i18n="experience.item1.sub3.li3">Panel administrativo (AdminLTE) con gestión de órdenes, productos, categorías, usuarios y gráficos de ingresos.</li>
+                                <li data-i18n="experience.item1.sub3.li4">Autenticación con Google OAuth y verificación de correo electrónico.</li>
                             </ul>
                         </div>
                     </div>
@@ -252,34 +262,34 @@
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <span class="badge-role">Full Stack Developer</span>
+                        <span class="badge-role" data-i18n="experience.item2.role">Full Stack Developer</span>
                         <h4>Farmacia Cubana</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Noviembre 2025 - Febrero 2026 · La Habana, Cuba</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item2.date">Noviembre 2025 - Febrero 2026 · La Habana, Cuba</span></p>
                         <ul>
-                            <li>Liderazgo técnico en el desarrollo de una plataforma e-commerce para productos farmacéuticos con Laravel 10.</li>
-                            <li>Diseño e implementación de la lógica de negocio para registro de clientes, pedidos y pagos.</li>
-                            <li>Automatización de pagos mediante integración de la pasarela Clip.</li>
-                            <li>Desarrollo de panel administrativo, gestión de usuarios y sistema de suscripciones.</li>
-                            <li>Dashboards y gráficos analíticos.</li>
+                            <li data-i18n="experience.item2.li1">Liderazgo técnico en el desarrollo de una plataforma e-commerce para productos farmacéuticos con Laravel 10.</li>
+                            <li data-i18n="experience.item2.li2">Diseño e implementación de la lógica de negocio para registro de clientes, pedidos y pagos.</li>
+                            <li data-i18n="experience.item2.li3">Automatización de pagos mediante integración de la pasarela Clip.</li>
+                            <li data-i18n="experience.item2.li4">Desarrollo de panel administrativo, gestión de usuarios y sistema de suscripciones.</li>
+                            <li data-i18n="experience.item2.li5">Dashboards y gráficos analíticos.</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <span class="badge-role">Full Stack Developer</span>
+                        <span class="badge-role" data-i18n="experience.item3.role">Full Stack Developer</span>
                         <h4>Gym Barcelona</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Noviembre 2024 - Noviembre 2025 · La Habana, Cuba</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item3.date">Noviembre 2024 - Noviembre 2025 · La Habana, Cuba</span></p>
                         <ul>
-                            <li>Desarrollo de un sistema integral para la administración de gimnasios.</li>
-                            <li>Motor de reservas con disponibilidad en tiempo real.</li>
-                            <li>Sistema de notificaciones automáticas por correo.</li>
-                            <li>Módulos financieros, cálculo automático de salarios y reportes de ingresos y gastos.</li>
+                            <li data-i18n="experience.item3.li1">Desarrollo de un sistema integral para la administración de gimnasios.</li>
+                            <li data-i18n="experience.item3.li2">Motor de reservas con disponibilidad en tiempo real.</li>
+                            <li data-i18n="experience.item3.li3">Sistema de notificaciones automáticas por correo.</li>
+                            <li data-i18n="experience.item3.li4">Módulos financieros, cálculo automático de salarios y reportes de ingresos y gastos.</li>
                         </ul>
                         <div class="subproject">
-                            <h6>Módulo de cafetería <span class="sub-date">Abril 2026 · contrato freelance puntual</span></h6>
+                            <h6><span data-i18n="experience.item3.sub1.title">Módulo de cafetería</span> <span class="sub-date" data-i18n="experience.item3.sub1.date">Abril 2026 · contrato freelance puntual</span></h6>
                             <ul>
-                                <li>Gestión de inventario, productos elaborados, menús, pedidos y recibos.</li>
+                                <li data-i18n="experience.item3.sub1.li1">Gestión de inventario, productos elaborados, menús, pedidos y recibos.</li>
                             </ul>
                         </div>
                     </div>
@@ -287,31 +297,31 @@
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <span class="badge-role">Full Stack Developer Freelance</span>
-                        <h4>Proyectos independientes</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Mayo 2024 - Noviembre 2024</p>
+                        <span class="badge-role" data-i18n="experience.item4.role">Full Stack Developer Freelance</span>
+                        <h4 data-i18n="experience.item4.company">Proyectos independientes</h4>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item4.date">Mayo 2024 - Noviembre 2024</span></p>
                         <div class="subproject">
-                            <h6>Dartur (Polonia)</h6>
+                            <h6>Dartur <span data-i18n="experience.item4.sub1.country">(Polonia)</span></h6>
                             <ul>
-                                <li>Plataforma para agencia de viajes con catálogo automatizado, pasarela de pagos, facturación y automatización de correos electrónicos.</li>
+                                <li data-i18n="experience.item4.sub1.li1">Plataforma para agencia de viajes con catálogo automatizado, pasarela de pagos, facturación y automatización de correos electrónicos.</li>
                             </ul>
                         </div>
                         <div class="subproject">
                             <h6>MK&amp;GC SURL</h6>
                             <ul>
-                                <li>Sistema logístico para transporte: gestión de vehículos y choferes, cálculo de recorridos y facturación automática.</li>
+                                <li data-i18n="experience.item4.sub2.li1">Sistema logístico para transporte: gestión de vehículos y choferes, cálculo de recorridos y facturación automática.</li>
                             </ul>
                         </div>
                         <div class="subproject">
                             <h6>Fecha Taxis &amp; Brumpá SURL</h6>
                             <ul>
-                                <li>Plataforma para transporte y turismo con sistema de reservas y automatización del flujo de clientes.</li>
+                                <li data-i18n="experience.item4.sub3.li1">Plataforma para transporte y turismo con sistema de reservas y automatización del flujo de clientes.</li>
                             </ul>
                         </div>
                         <div class="subproject">
                             <h6>Caribbean Supply Spa</h6>
                             <ul>
-                                <li>Plataforma corporativa para servicios de importación y exportación entre Chile y Cuba.</li>
+                                <li data-i18n="experience.item4.sub4.li1">Plataforma corporativa para servicios de importación y exportación entre Chile y Cuba.</li>
                             </ul>
                         </div>
                     </div>
@@ -321,62 +331,62 @@
                     <div class="timeline-content">
                         <span class="badge-role">Backend Developer</span>
                         <h4>Mandao</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Mayo 2023 - Marzo 2024</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item5.date">Mayo 2023 - Marzo 2024</span></p>
                         <ul>
-                            <li>Desarrollo del core administrativo de una plataforma de última milla.</li>
-                            <li>Sistema de roles y permisos.</li>
-                            <li>Gestión operativa de mensajeros y herramientas administrativas.</li>
+                            <li data-i18n="experience.item5.li1">Desarrollo del core administrativo de una plataforma de última milla.</li>
+                            <li data-i18n="experience.item5.li2">Sistema de roles y permisos.</li>
+                            <li data-i18n="experience.item5.li3">Gestión operativa de mensajeros y herramientas administrativas.</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content">
-                        <span class="badge-role">Full Stack Developer</span>
+                        <span class="badge-role" data-i18n="experience.item6.role">Full Stack Developer</span>
                         <h4>Havana Ship</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Abril 2022 - Septiembre 2023</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item6.date">Abril 2022 - Septiembre 2023</span></p>
                         <ul>
-                            <li>Desarrollo y mantenimiento de una plataforma de envíos internacionales.</li>
-                            <li>Sistema para clientes mayoristas con gestión de saldo, recargas e historial de pedidos.</li>
-                            <li>Optimización del rendimiento mediante Cloudflare.</li>
+                            <li data-i18n="experience.item6.li1">Desarrollo y mantenimiento de una plataforma de envíos internacionales.</li>
+                            <li data-i18n="experience.item6.li2">Sistema para clientes mayoristas con gestión de saldo, recargas e historial de pedidos.</li>
+                            <li data-i18n="experience.item6.li3">Optimización del rendimiento mediante Cloudflare.</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content alt">
-                        <span class="badge-role secondary">Especialista en Uso Racional de los Recursos</span>
+                        <span class="badge-role secondary" data-i18n="experience.item7.role">Especialista en Uso Racional de los Recursos</span>
                         <h4>Empresa Comercializadora de Tabaco «La Vega»</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Octubre 2022 - Octubre 2024</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item7.date">Octubre 2022 - Octubre 2024</span></p>
                         <ul>
-                            <li>Control nacional de recursos energéticos y optimización del consumo.</li>
-                            <li>Análisis estadístico y elaboración de reportes.</li>
-                            <li>Desarrollo de estrategias para la eficiencia energética.</li>
+                            <li data-i18n="experience.item7.li1">Control nacional de recursos energéticos y optimización del consumo.</li>
+                            <li data-i18n="experience.item7.li2">Análisis estadístico y elaboración de reportes.</li>
+                            <li data-i18n="experience.item7.li3">Desarrollo de estrategias para la eficiencia energética.</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content alt">
-                        <span class="badge-role secondary">Analista Agroindustrial A</span>
+                        <span class="badge-role secondary" data-i18n="experience.item8.role">Analista Agroindustrial A</span>
                         <h4>Empresa Comercializadora de Tabaco «La Vega»</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Octubre 2017 - Abril 2023</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item8.date">Octubre 2017 - Abril 2023</span></p>
                         <ul>
-                            <li>Elaboración de reportes nacionales y soporte a la toma de decisiones.</li>
-                            <li>Desarrollo de sistemas de control de transporte.</li>
-                            <li>Gestión de contenedores, equipos y choferes, y manejo de incidencias.</li>
+                            <li data-i18n="experience.item8.li1">Elaboración de reportes nacionales y soporte a la toma de decisiones.</li>
+                            <li data-i18n="experience.item8.li2">Desarrollo de sistemas de control de transporte.</li>
+                            <li data-i18n="experience.item8.li3">Gestión de contenedores, equipos y choferes, y manejo de incidencias.</li>
                         </ul>
                     </div>
                 </div>
 
                 <div class="timeline-item reveal">
                     <div class="timeline-content alt">
-                        <span class="badge-role secondary">Analista Agroindustrial B</span>
+                        <span class="badge-role secondary" data-i18n="experience.item9.role">Analista Agroindustrial B</span>
                         <h4>UBE División Ciudad de La Habana</h4>
-                        <p class="date"><i class="bi bi-calendar3"></i> Diciembre 2016 - Octubre 2017</p>
+                        <p class="date"><i class="bi bi-calendar3"></i> <span data-i18n="experience.item9.date">Diciembre 2016 - Octubre 2017</span></p>
                         <ul>
-                            <li>Elaboración de reportes comerciales y análisis estadístico.</li>
-                            <li>Apoyo en la toma de decisiones y optimización de procesos comerciales.</li>
+                            <li data-i18n="experience.item9.li1">Elaboración de reportes comerciales y análisis estadístico.</li>
+                            <li data-i18n="experience.item9.li2">Apoyo en la toma de decisiones y optimización de procesos comerciales.</li>
                         </ul>
                     </div>
                 </div>
@@ -389,8 +399,8 @@
     <section id="projects" class="projects-section">
         <div class="container">
             <div class="section-title reveal">
-                <span class="eyebrow">Portafolio</span>
-                <h2>Proyectos Destacados</h2>
+                <span class="eyebrow" data-i18n="projects.eyebrow">Portafolio</span>
+                <h2 data-i18n="projects.title">Proyectos Destacados</h2>
             </div>
             <div class="row g-4">
 
@@ -402,7 +412,7 @@
                         <div class="project-info">
                             <h4>VIP To Travel</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> viptotravel.com</p>
-                            <p>Reservas de excursiones y transfers en el Caribe: cotización por distancia y hora, gestión de flota y choferes, facturación y vouchers en PDF.</p>
+                            <p data-i18n="projects.item1.desc">Reservas de excursiones y transfers en el Caribe: cotización por distancia y hora, gestión de flota y choferes, facturación y vouchers en PDF.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel 10</span>
                                 <span class="tag">MySQL</span>
@@ -421,12 +431,12 @@
                         <div class="project-info">
                             <h4>eBrumpá</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> ebrumpa.brumpa.net</p>
-                            <p>E-commerce de productos alimenticios con Stripe Checkout, PayPal, Zelle y pago contra entrega, webhooks idempotentes y módulo de envíos por municipio.</p>
+                            <p data-i18n="projects.item2.desc">E-commerce de productos alimenticios con Stripe Checkout, PayPal, Zelle y pago contra entrega, webhooks idempotentes y módulo de envíos por municipio.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel</span>
                                 <span class="tag">Stripe</span>
                                 <span class="tag">PayPal</span>
-                                <span class="tag">MVC + Servicios</span>
+                                <span class="tag" data-i18n="projects.item2.tag4">MVC + Servicios</span>
                             </div>
                         </div>
                     </article>
@@ -440,7 +450,7 @@
                         <div class="project-info">
                             <h4>Tienda MKGC Group</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> tienda.mkgcgroup.com</p>
-                            <p>Envío de productos a Cuba desde el exterior: carrito persistente, checkout geolocalizado, pagos Clip y Zelle con confirmación por webhook y panel AdminLTE.</p>
+                            <p data-i18n="projects.item3.desc">Envío de productos a Cuba desde el exterior: carrito persistente, checkout geolocalizado, pagos Clip y Zelle con confirmación por webhook y panel AdminLTE.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel</span>
                                 <span class="tag">Clip</span>
@@ -458,8 +468,8 @@
                         </div>
                         <div class="project-info">
                             <h4>Farmacia Cubana</h4>
-                            <p class="project-link"><i class="bi bi-link-45deg"></i> E-commerce farmacéutico</p>
-                            <p>Plataforma de venta de productos farmacéuticos con registro de clientes, pedidos, suscripciones, pagos automatizados con Clip y dashboards analíticos.</p>
+                            <p class="project-link"><i class="bi bi-link-45deg"></i> <span data-i18n="projects.item4.link">E-commerce farmacéutico</span></p>
+                            <p data-i18n="projects.item4.desc">Plataforma de venta de productos farmacéuticos con registro de clientes, pedidos, suscripciones, pagos automatizados con Clip y dashboards analíticos.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel 10</span>
                                 <span class="tag">MySQL</span>
@@ -478,7 +488,7 @@
                         <div class="project-info">
                             <h4>Gym Barcelona</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> gymbarcelona.com</p>
-                            <p>Sistema integral para gimnasios: reservas con disponibilidad en tiempo real, notificaciones por correo, módulos financieros, salarios y módulo de cafetería.</p>
+                            <p data-i18n="projects.item5.desc">Sistema integral para gimnasios: reservas con disponibilidad en tiempo real, notificaciones por correo, módulos financieros, salarios y módulo de cafetería.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel</span>
                                 <span class="tag">MySQL</span>
@@ -497,7 +507,7 @@
                         <div class="project-info">
                             <h4>Havana Ship</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> havanaship.net</p>
-                            <p>Plataforma de envíos internacionales con subsistema para clientes mayoristas: gestión de saldo, recargas, historial de pedidos y optimización con Cloudflare.</p>
+                            <p data-i18n="projects.item6.desc">Plataforma de envíos internacionales con subsistema para clientes mayoristas: gestión de saldo, recargas, historial de pedidos y optimización con Cloudflare.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel</span>
                                 <span class="tag">MySQL</span>
@@ -515,7 +525,7 @@
                         <div class="project-info">
                             <h4>Mandao</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> mandao.app</p>
-                            <p>Core administrativo para plataforma de mensajería de última milla: roles y permisos, gestión operativa de mensajeros y herramientas internas.</p>
+                            <p data-i18n="projects.item7.desc">Core administrativo para plataforma de mensajería de última milla: roles y permisos, gestión operativa de mensajeros y herramientas internas.</p>
                             <div class="project-tags">
                                 <span class="tag">Laravel</span>
                                 <span class="tag">MySQL</span>
@@ -533,7 +543,7 @@
                         <div class="project-info">
                             <h4>Dartur</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> dartur-egzotyka.pl</p>
-                            <p>Plataforma para agencia de viajes en Polonia con catálogo automatizado, pasarela de pagos, facturación y automatización de correos electrónicos.</p>
+                            <p data-i18n="projects.item8.desc">Plataforma para agencia de viajes en Polonia con catálogo automatizado, pasarela de pagos, facturación y automatización de correos electrónicos.</p>
                             <div class="project-tags">
                                 <span class="tag">PHP</span>
                                 <span class="tag">JavaScript</span>
@@ -551,7 +561,7 @@
                         <div class="project-info">
                             <h4>Caribbean Supply</h4>
                             <p class="project-link"><i class="bi bi-link-45deg"></i> caribbeansupply.cl</p>
-                            <p>Plataforma corporativa para la gestión de servicios de importación y exportación entre Chile y Cuba.</p>
+                            <p data-i18n="projects.item9.desc">Plataforma corporativa para la gestión de servicios de importación y exportación entre Chile y Cuba.</p>
                             <div class="project-tags">
                                 <span class="tag">PHP</span>
                                 <span class="tag">Bootstrap</span>
@@ -569,14 +579,14 @@
     <section id="education" class="education-section">
         <div class="container">
             <div class="section-title reveal">
-                <span class="eyebrow">Formación</span>
-                <h2>Educación e Idiomas</h2>
+                <span class="eyebrow" data-i18n="education.eyebrow">Formación</span>
+                <h2 data-i18n="education.title">Educación e Idiomas</h2>
             </div>
             <div class="row g-4">
                 <div class="col-lg-4">
                     <div class="edu-card reveal">
                         <i class="bi bi-mortarboard"></i>
-                        <h5>Ingeniería Informática</h5>
+                        <h5 data-i18n="education.item1.title">Ingeniería Informática</h5>
                         <p class="edu-place">Universidad Tecnológica de La Habana «José Antonio Echeverría» (CUJAE)</p>
                         <p class="date">2014 - 2020</p>
                     </div>
@@ -584,16 +594,16 @@
                 <div class="col-lg-4">
                     <div class="edu-card reveal">
                         <i class="bi bi-translate"></i>
-                        <h5>DELF B1 — Francés</h5>
-                        <p class="edu-place">Alianza Francesa de La Habana</p>
+                        <h5 data-i18n="education.item2.title">DELF B1 — Francés</h5>
+                        <p class="edu-place" data-i18n="education.item2.place">Alianza Francesa de La Habana</p>
                         <p class="date">2019 - 2022</p>
                     </div>
                 </div>
                 <div class="col-lg-4">
                     <div class="edu-card reveal">
                         <i class="bi bi-chat-square-text"></i>
-                        <h5>Idiomas</h5>
-                        <p class="edu-place">Español (nativo) · Francés (DELF B1)</p>
+                        <h5 data-i18n="education.item3.title">Idiomas</h5>
+                        <p class="edu-place" data-i18n="education.item3.place">Español (nativo) · Francés (DELF B1)</p>
                         <p class="date">&nbsp;</p>
                     </div>
                 </div>
@@ -607,7 +617,7 @@
             <div class="row align-items-center">
                 <div class="col-lg-6 mb-3">
                     <h4>David Cruz López</h4>
-                    <p>Full Stack Developer especializado en Laravel · La Habana, Cuba</p>
+                    <p data-i18n="footer.role">Full Stack Developer especializado en Laravel · La Habana, Cuba</p>
                     <p class="footer-mail"><a href="mailto:davicruzlopez@gmail.com">davicruzlopez@gmail.com</a></p>
                 </div>
                 <div class="col-lg-6 text-lg-end">
@@ -615,23 +625,24 @@
                         <a href="mailto:davicruzlopez@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
                         <a href="https://www.linkedin.com/in/david-cruz-l%C3%B3pez-006731124" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
                         <a href="https://github.com/08walker" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                        <a href="https://08walker.github.io/portafolio-cv/" target="_blank" rel="noopener" aria-label="Portafolio"><i class="bi bi-globe"></i></a>
+                        <a href="https://08walker.github.io/portafolio-cv/" target="_blank" rel="noopener" aria-label="Portafolio" data-i18n-attr-aria-label="a11y.portfolio"><i class="bi bi-globe"></i></a>
                     </div>
                 </div>
             </div>
             <hr>
             <div class="text-center">
-                <p>&copy; 2026 David Cruz López. Todos los derechos reservados.</p>
+                <p data-i18n="footer.copyright">&copy; 2026 David Cruz López. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
 
-    <button class="back-to-top" id="backToTop" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+    <button class="back-to-top" id="backToTop" aria-label="Volver arriba" data-i18n-attr-aria-label="a11y.backToTop"><i class="bi bi-arrow-up"></i></button>
 
     <!-- jQuery 3.7 -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <!-- Bootstrap 5 JS -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="js/i18n.js"></script>
     <script src="js/main.js"></script>
 </body>
 </html>
