@@ -11,11 +11,16 @@
     var translations = {
         es: {
             meta: { description: 'Curriculum Vitae de David Cruz López, Full Stack Developer especializado en Laravel, PHP y MySQL.' },
+            og: {
+                locale: 'es_ES',
+                title: 'David Cruz López — Full Stack Developer | Laravel & PHP',
+                description: 'Ingeniero Informático especializado en Laravel / PHP: arquitectura backend, REST APIs, e-commerce con pasarelas de pago y sistemas administrativos. Más de 12 plataformas entregadas.'
+            },
             a11y: {
                 menu: 'Menú',
                 scrollDown: 'Bajar',
                 backToTop: 'Volver arriba',
-                portfolio: 'Portafolio'
+                downloadCv: 'Descargar CV en PDF'
             },
             nav: {
                 home: 'Inicio', about: 'Sobre Mí', skills: 'Habilidades', experience: 'Experiencia',
@@ -27,6 +32,7 @@
                 roles: ['Full Stack Developer', 'Especialista en Laravel / PHP', 'Arquitectura Backend & REST APIs', 'E-commerce y Sistemas Administrativos'],
                 text: 'Ingeniero Informático con sólida experiencia en el desarrollo de aplicaciones web escalables y robustas, especializado en el ecosistema <strong>Laravel / PHP</strong>. Diseño arquitecturas backend, REST APIs y soluciones completas Full Stack para e-commerce, logística, turismo y administración empresarial.',
                 btnContact: 'Contáctame',
+                btnCv: 'Descargar CV',
                 btnProjects: 'Ver Proyectos',
                 location: 'La Habana, Cuba'
             },
@@ -35,7 +41,7 @@
                 lead: 'Desarrollador Full Stack graduado de Ingeniería Informática en la Universidad Tecnológica de La Habana «José Antonio Echeverría» (CUJAE).',
                 p1: 'Me especializo en el desarrollo web con <strong>Laravel</strong>, trabajando con PHP, MySQL, JavaScript, CSS y HTML. Mi pasión es el backend: el diseño de arquitecturas, la modelación de datos y las APIs que sostienen cualquier plataforma seria.',
                 p2: 'He construido e-commerce con pasarelas de pago (Clip, Stripe, PayPal, Zelle), sistemas de reservas y facturación para turismo, plataformas logísticas de transporte y paneles administrativos con roles, permisos y auditoría. Antes de dedicarme por completo al desarrollo trabajé como analista agroindustrial, experiencia que me dio una perspectiva muy práctica sobre optimización de procesos y toma de decisiones basada en datos.',
-                stat1: 'Años de experiencia', stat2: 'Proyectos entregados', stat3: 'Pasarelas de pago integradas',
+                stat1: 'Años en desarrollo web', stat2: 'Proyectos entregados', stat3: 'Pasarelas de pago integradas',
                 skill1: { desc: 'Laravel, PHP, REST APIs, arquitectura MVC y capa de servicios' },
                 skill2: { desc: 'HTML5, CSS3, JavaScript, Bootstrap, jQuery' },
                 skill3: { title: 'Bases de Datos', desc: 'MySQL, diseño y optimización de esquemas relacionales' },
@@ -45,7 +51,7 @@
                 title: 'Habilidades',
                 backend: { chip4: 'Arquitectura Backend' },
                 data: { title: 'Datos', chip2: 'Diseño de BD', chip3: 'Optimización', chip4: 'Reportes y gráficos' },
-                tools: { title: 'Herramientas' },
+                tools: { title: 'Herramientas', chip7: 'Generación de PDF' },
                 specialties: {
                     title: 'Especialidades',
                     chip1: 'Desarrollo Full Stack', chip2: 'Arquitectura Backend', chip4: 'Sistemas Administrativos',
@@ -94,7 +100,7 @@
                     li2: 'Motor de reservas con disponibilidad en tiempo real.',
                     li3: 'Sistema de notificaciones automáticas por correo.',
                     li4: 'Módulos financieros, cálculo automático de salarios y reportes de ingresos y gastos.',
-                    sub1: { title: 'Módulo de cafetería', date: 'Abril 2026 · contrato freelance puntual', li1: 'Gestión de inventario, productos elaborados, menús, pedidos y recibos.' }
+                    sub1: { title: 'Módulo de cafetería — ampliación posterior', date: 'Abril 2026 · contrato freelance puntual', li1: 'Gestión de inventario, productos elaborados, menús, pedidos y recibos.' }
                 },
                 item4: {
                     role: 'Full Stack Developer Freelance', company: 'Proyectos independientes', date: 'Mayo 2024 - Noviembre 2024',
@@ -122,7 +128,7 @@
                     li3: 'Desarrollo de estrategias para la eficiencia energética.'
                 },
                 item8: {
-                    role: 'Analista Agroindustrial A', date: 'Octubre 2017 - Abril 2023',
+                    role: 'Analista Agroindustrial A', date: 'Octubre 2017 - Octubre 2022',
                     li1: 'Elaboración de reportes nacionales y soporte a la toma de decisiones.',
                     li2: 'Desarrollo de sistemas de control de transporte.',
                     li3: 'Gestión de contenedores, equipos y choferes, y manejo de incidencias.'
@@ -149,7 +155,7 @@
                 eyebrow: 'Formación', title: 'Educación e Idiomas',
                 item1: { title: 'Ingeniería Informática' },
                 item2: { title: 'DELF B1 — Francés', place: 'Alianza Francesa de La Habana' },
-                item3: { title: 'Idiomas', place: 'Español (nativo) · Francés (DELF B1)' }
+                item3: { title: 'Idiomas', place: 'Español (nativo) · Inglés (B1) · Francés (DELF B1)' }
             },
             footer: {
                 role: 'Full Stack Developer especializado en Laravel · La Habana, Cuba',
@@ -158,11 +164,16 @@
         },
         en: {
             meta: { description: 'Resume of David Cruz López, Full Stack Developer specialized in Laravel, PHP and MySQL.' },
+            og: {
+                locale: 'en_US',
+                title: 'David Cruz López — Full Stack Developer | Laravel & PHP',
+                description: 'Computer Engineer specialized in Laravel / PHP: backend architecture, REST APIs, e-commerce with payment gateways and administrative systems. 12+ platforms delivered.'
+            },
             a11y: {
                 menu: 'Menu',
                 scrollDown: 'Scroll down',
                 backToTop: 'Back to top',
-                portfolio: 'Portfolio'
+                downloadCv: 'Download CV as PDF'
             },
             nav: {
                 home: 'Home', about: 'About Me', skills: 'Skills', experience: 'Experience',
@@ -174,6 +185,7 @@
                 roles: ['Full Stack Developer', 'Laravel / PHP Specialist', 'Backend Architecture & REST APIs', 'E-commerce & Administrative Systems'],
                 text: "Computer Engineer with solid experience building scalable, robust web applications, specialized in the <strong>Laravel / PHP</strong> ecosystem. I design backend architectures, REST APIs and complete Full Stack solutions for e-commerce, logistics, tourism and business administration.",
                 btnContact: 'Contact Me',
+                btnCv: 'Download CV',
                 btnProjects: 'View Projects',
                 location: 'Havana, Cuba'
             },
@@ -182,7 +194,7 @@
                 lead: 'Full Stack Developer, graduate in Computer Engineering from the Technological University of Havana «José Antonio Echeverría» (CUJAE).',
                 p1: 'I specialize in web development with <strong>Laravel</strong>, working with PHP, MySQL, JavaScript, CSS and HTML. My passion is the backend: architecture design, data modeling and the APIs that power any serious platform.',
                 p2: 'I have built e-commerce platforms with payment gateways (Clip, Stripe, PayPal, Zelle), booking and billing systems for tourism, logistics platforms for transportation, and admin panels with roles, permissions and audit trails. Before dedicating myself fully to development I worked as an agro-industrial analyst, an experience that gave me a very practical perspective on process optimization and data-driven decision making.',
-                stat1: 'Years of experience', stat2: 'Projects delivered', stat3: 'Payment gateways integrated',
+                stat1: 'Years in web development', stat2: 'Projects delivered', stat3: 'Payment gateways integrated',
                 skill1: { desc: 'Laravel, PHP, REST APIs, MVC architecture and service layer' },
                 skill2: { desc: 'HTML5, CSS3, JavaScript, Bootstrap, jQuery' },
                 skill3: { title: 'Databases', desc: 'MySQL, design and optimization of relational schemas' },
@@ -192,7 +204,7 @@
                 title: 'Skills',
                 backend: { chip4: 'Backend Architecture' },
                 data: { title: 'Data', chip2: 'DB Design', chip3: 'Optimization', chip4: 'Reports & Charts' },
-                tools: { title: 'Tools' },
+                tools: { title: 'Tools', chip7: 'PDF Generation' },
                 specialties: {
                     title: 'Specialties',
                     chip1: 'Full Stack Development', chip2: 'Backend Architecture', chip4: 'Administrative Systems',
@@ -241,7 +253,7 @@
                     li2: 'Booking engine with real-time availability.',
                     li3: 'Automatic email notification system.',
                     li4: 'Financial modules, automatic salary calculation and income/expense reports.',
-                    sub1: { title: 'Cafeteria module', date: 'April 2026 · one-off freelance contract', li1: 'Inventory management, prepared products, menus, orders and receipts.' }
+                    sub1: { title: 'Cafeteria module — later expansion', date: 'April 2026 · one-off freelance contract', li1: 'Inventory management, prepared products, menus, orders and receipts.' }
                 },
                 item4: {
                     role: 'Freelance Full Stack Developer', company: 'Independent Projects', date: 'May 2024 - November 2024',
@@ -269,7 +281,7 @@
                     li3: 'Development of energy efficiency strategies.'
                 },
                 item8: {
-                    role: 'Agro-Industrial Analyst A', date: 'October 2017 - April 2023',
+                    role: 'Agro-Industrial Analyst A', date: 'October 2017 - October 2022',
                     li1: 'Preparation of national reports and decision-making support.',
                     li2: 'Development of transportation control systems.',
                     li3: 'Management of containers, equipment and drivers, and incident handling.'
@@ -296,7 +308,7 @@
                 eyebrow: 'Education', title: 'Education & Languages',
                 item1: { title: 'Computer Engineering' },
                 item2: { title: 'DELF B1 — French', place: 'Alliance Française de La Habana' },
-                item3: { title: 'Languages', place: 'Spanish (native) · French (DELF B1)' }
+                item3: { title: 'Languages', place: 'Spanish (native) · English (B1) · French (DELF B1)' }
             },
             footer: {
                 role: 'Full Stack Developer specialized in Laravel · Havana, Cuba',
@@ -305,11 +317,16 @@
         },
         fr: {
             meta: { description: 'CV de David Cruz López, développeur Full Stack spécialisé en Laravel, PHP et MySQL.' },
+            og: {
+                locale: 'fr_FR',
+                title: 'David Cruz López — Développeur Full Stack | Laravel & PHP',
+                description: "Ingénieur informatique spécialisé en Laravel / PHP : architecture backend, API REST, e-commerce avec passerelles de paiement et systèmes de gestion. Plus de 12 plateformes livrées."
+            },
             a11y: {
                 menu: 'Menu',
                 scrollDown: 'Défiler vers le bas',
                 backToTop: 'Retour en haut',
-                portfolio: 'Portfolio'
+                downloadCv: 'Télécharger le CV en PDF'
             },
             nav: {
                 home: 'Accueil', about: 'À propos', skills: 'Compétences', experience: 'Expérience',
@@ -321,6 +338,7 @@
                 roles: ['Développeur Full Stack', 'Spécialiste Laravel / PHP', 'Architecture Backend & API REST', 'E-commerce & Systèmes de Gestion'],
                 text: "Ingénieur informatique avec une solide expérience dans le développement d'applications web évolutives et robustes, spécialisé dans l'écosystème <strong>Laravel / PHP</strong>. Je conçois des architectures backend, des API REST et des solutions Full Stack complètes pour l'e-commerce, la logistique, le tourisme et la gestion d'entreprise.",
                 btnContact: 'Contactez-moi',
+                btnCv: 'Télécharger le CV',
                 btnProjects: 'Voir les Projets',
                 location: 'La Havane, Cuba'
             },
@@ -329,7 +347,7 @@
                 lead: "Développeur Full Stack, diplômé en génie informatique de l'Université Technologique de La Havane « José Antonio Echeverría » (CUJAE).",
                 p1: "Je me spécialise dans le développement web avec <strong>Laravel</strong>, en travaillant avec PHP, MySQL, JavaScript, CSS et HTML. Ma passion est le backend : la conception d'architectures, la modélisation des données et les API qui soutiennent toute plateforme sérieuse.",
                 p2: "J'ai construit des plateformes e-commerce avec passerelles de paiement (Clip, Stripe, PayPal, Zelle), des systèmes de réservation et de facturation pour le tourisme, des plateformes logistiques de transport et des panneaux d'administration avec rôles, permissions et audit. Avant de me consacrer entièrement au développement, j'ai travaillé comme analyste agro-industriel, une expérience qui m'a donné une perspective très pratique sur l'optimisation des processus et la prise de décision basée sur les données.",
-                stat1: "Années d'expérience", stat2: 'Projets livrés', stat3: 'Passerelles de paiement intégrées',
+                stat1: 'Années en développement web', stat2: 'Projets livrés', stat3: 'Passerelles de paiement intégrées',
                 skill1: { desc: 'Laravel, PHP, API REST, architecture MVC et couche de services' },
                 skill2: { desc: 'HTML5, CSS3, JavaScript, Bootstrap, jQuery' },
                 skill3: { title: 'Bases de données', desc: 'MySQL, conception et optimisation de schémas relationnels' },
@@ -339,7 +357,7 @@
                 title: 'Compétences',
                 backend: { chip4: 'Architecture Backend' },
                 data: { title: 'Données', chip2: 'Conception BDD', chip3: 'Optimisation', chip4: 'Rapports et graphiques' },
-                tools: { title: 'Outils' },
+                tools: { title: 'Outils', chip7: 'Génération de PDF' },
                 specialties: {
                     title: 'Spécialités',
                     chip1: 'Développement Full Stack', chip2: 'Architecture Backend', chip4: 'Systèmes Administratifs',
@@ -388,7 +406,7 @@
                     li2: 'Moteur de réservation avec disponibilité en temps réel.',
                     li3: 'Système de notifications automatiques par e-mail.',
                     li4: 'Modules financiers, calcul automatique des salaires et rapports de revenus et dépenses.',
-                    sub1: { title: 'Module de cafétéria', date: 'Avril 2026 · contrat freelance ponctuel', li1: 'Gestion des stocks, produits préparés, menus, commandes et reçus.' }
+                    sub1: { title: 'Module de cafétéria — extension ultérieure', date: 'Avril 2026 · contrat freelance ponctuel', li1: 'Gestion des stocks, produits préparés, menus, commandes et reçus.' }
                 },
                 item4: {
                     role: 'Développeur Full Stack Freelance', company: 'Projets indépendants', date: 'Mai 2024 - Novembre 2024',
@@ -416,7 +434,7 @@
                     li3: "Développement de stratégies d'efficacité énergétique."
                 },
                 item8: {
-                    role: 'Analyste Agro-Industriel A', date: 'Octobre 2017 - Avril 2023',
+                    role: 'Analyste Agro-Industriel A', date: 'Octobre 2017 - Octobre 2022',
                     li1: 'Élaboration de rapports nationaux et soutien à la prise de décision.',
                     li2: 'Développement de systèmes de contrôle du transport.',
                     li3: 'Gestion des conteneurs, équipements et chauffeurs, et traitement des incidents.'
@@ -443,7 +461,7 @@
                 eyebrow: 'Formation', title: 'Formation et Langues',
                 item1: { title: 'Génie Informatique' },
                 item2: { title: 'DELF B1 — Français', place: 'Alliance Française de La Havane' },
-                item3: { title: 'Langues', place: 'Espagnol (natif) · Français (DELF B1)' }
+                item3: { title: 'Langues', place: 'Espagnol (natif) · Anglais (B1) · Français (DELF B1)' }
             },
             footer: {
                 role: 'Développeur Full Stack spécialisé en Laravel · La Havane, Cuba',

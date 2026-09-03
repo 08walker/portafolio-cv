@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:1200px; height:630px; }
+  body {
+    font-family:'Poppins', 'Segoe UI', sans-serif;
+    background:#0f172a;
+    color:#fff;
+    position:relative;
+    overflow:hidden;
+  }
+  .grid {
+    position:absolute; inset:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+    background-size:60px 60px;
+  }
+  .glow {
+    position:absolute; width:620px; height:620px; border-radius:50%;
+    background:#2563eb; opacity:.20; filter:blur(20px);
+    right:-180px; top:-190px;
+  }
+  .bar { position:absolute; left:0; top:0; bottom:0; width:14px; background:#2563eb; }
+  .wrap { position:relative; padding:76px 90px 0 104px; height:100%; display:flex; flex-direction:column; }
+  .eyebrow {
+    display:inline-flex; align-items:center; gap:12px;
+    font-size:20px; font-weight:500; letter-spacing:.14em; text-transform:uppercase;
+    color:#93b4fd;
+  }
+  .dot { width:12px; height:12px; border-radius:50%; background:#22c55e; display:inline-block; }
+  h1 { font-size:82px; font-weight:700; line-height:1.05; margin-top:26px; letter-spacing:-.02em; }
+  h1 .dotted { color:#2563eb; }
+  h2 {
+    font-size:36px; font-weight:600; color:#e2e8f0; margin-top:20px; letter-spacing:-.01em;
+  }
+  h2 b { color:#fff; font-weight:700; }
+  .chips { display:flex; flex-wrap:nowrap; gap:12px; margin-top:34px; }
+  .chip {
+    font-size:21px; font-weight:500; color:#dbe6ff; white-space:nowrap;
+    background:rgba(37,99,235,.20);
+    border:1px solid rgba(147,180,253,.42);
+    border-radius:999px; padding:10px 20px;
+  }
+  .foot {
+    margin-top:auto; margin-bottom:0;
+    border-top:1px solid rgba(226,232,240,.16);
+    padding:26px 0 46px;
+    display:flex; align-items:center; gap:34px;
+    font-size:21px; color:#cbd5e1; font-weight:400;
+  }
+  .foot span { display:inline-flex; align-items:center; gap:11px; white-space:nowrap; }
+  .foot svg { width:25px; height:25px; fill:#93b4fd; flex:none; }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="glow"></div>
+  <div class="bar"></div>
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Disponible para nuevos proyectos</p>
+    <h1>David Cruz López<span class="dotted">.</span></h1>
+    <h2>Full Stack Developer &nbsp;·&nbsp; <b>Laravel / PHP</b></h2>
+    <div class="chips">
+      <span class="chip">Arquitectura Backend</span>
+      <span class="chip">REST APIs</span>
+      <span class="chip">E-commerce</span>
+      <span class="chip">Pasarelas de pago</span>
+      <span class="chip">MySQL</span>
+    </div>
+    <div class="foot">
+      <span>
+        <svg viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+        La Habana, Cuba
+      </span>
+      <span>
+        <svg viewBox="0 0 16 16"><path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105V5.383zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741zM1 11.105l4.708-2.897L1 5.383v5.722z"/></svg>
+        davicruzlopez@gmail.com
+      </span>
+      <span>
+        <svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.4 7.4 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+        github.com/08walker
+      </span>
+    </div>
+  </div>
+</body>
+</html>
