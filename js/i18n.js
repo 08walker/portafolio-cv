@@ -64,6 +64,16 @@
                 item1: {
                     role: 'Full Stack Developer Freelance', date: 'Noviembre 2025 - Actualidad',
                     desc: 'Desarrollo independiente de plataformas web a medida bajo marca propia, gestionando proyectos en paralelo para distintos clientes.',
+                    sub4: {
+                        date: 'Mayo 2026 - Actualidad',
+                        li1: 'Plataforma SaaS multi-negocio de reservas online (peluquerías, clínicas, talleres, restaurantes) con Laravel 10, React, Inertia.js y Tailwind CSS: cada negocio gestiona su ficha pública, servicios, equipo y agenda.',
+                        li2: 'Motor de disponibilidad en tiempo real (horarios, ausencias, capacidad de servicios y recursos físicos) con bloqueo transaccional para evitar dobles reservas.',
+                        li3: 'Monetización con planes de suscripción que activan módulos y fijan límites de uso, con prueba gratuita, renovaciones, cupones y facturación automática.',
+                        li4: 'Control de acceso en dos capas, roles (Spatie Permission) y funciones del plan contratado, aplicado en backend e interfaz.',
+                        li5: 'Módulos de membresías, eventos con aforo, check-in con QR, pases en PDF, reseñas e informes exportables a Excel/CSV.',
+                        li6: 'API REST versionada con Sanctum y documentación automática, Google OAuth, auditoría, tareas programadas y SEO técnico (sitemap, Open Graph, JSON-LD).',
+                        li7: 'Unos 540 tests automatizados con PHPUnit sobre reservas, disponibilidad, pagos y permisos.'
+                    },
                     sub1: {
                         date: 'Mayo 2026 - Actualidad',
                         li1: 'Plataforma de reservas de excursiones y transfers para el Caribe desarrollada en Laravel 10.',
@@ -217,6 +227,16 @@
                 item1: {
                     role: 'Freelance Full Stack Developer', date: 'November 2025 - Present',
                     desc: 'Independent development of custom web platforms under my own brand, managing parallel projects for different clients.',
+                    sub4: {
+                        date: 'May 2026 - Present',
+                        li1: 'Multi-tenant SaaS online booking platform (hair salons, clinics, workshops, restaurants) built with Laravel 10, React, Inertia.js and Tailwind CSS: each business manages its public profile, services, staff and schedule.',
+                        li2: 'Real-time availability engine (staff schedules, absences, service capacity and physical resources) with transactional locking to prevent double bookings.',
+                        li3: 'Monetization through subscription plans that enable modules and set usage limits, with free trial, renewals, coupons and automatic invoicing.',
+                        li4: 'Two-layer access control, roles (Spatie Permission) and subscribed plan features, enforced in both backend and UI.',
+                        li5: 'Modules for memberships, capacity-limited events, QR check-in, PDF booking passes, reviews and Excel/CSV exportable reports.',
+                        li6: 'Versioned REST API with Sanctum and auto-generated docs, Google OAuth, audit logging, scheduled jobs and technical SEO (sitemap, Open Graph, JSON-LD).',
+                        li7: 'Around 540 automated PHPUnit tests covering bookings, availability, payments and permissions.'
+                    },
                     sub1: {
                         date: 'May 2026 - Present',
                         li1: 'Excursion and transfer booking platform for the Caribbean, built with Laravel 10.',
@@ -370,6 +390,16 @@
                 item1: {
                     role: 'Développeur Full Stack Freelance', date: 'Novembre 2025 - Présent',
                     desc: "Développement indépendant de plateformes web sur mesure sous ma propre marque, gérant des projets en parallèle pour différents clients.",
+                    sub4: {
+                        date: 'Mai 2026 - Présent',
+                        li1: "Plateforme SaaS multi-entreprises de réservation en ligne (salons de coiffure, cliniques, ateliers, restaurants) développée avec Laravel 10, React, Inertia.js et Tailwind CSS : chaque entreprise gère sa fiche publique, ses services, son équipe et son agenda.",
+                        li2: "Moteur de disponibilité en temps réel (horaires, absences, capacité des services et ressources physiques) avec verrouillage transactionnel pour éviter les doubles réservations.",
+                        li3: "Monétisation par forfaits d'abonnement activant des modules et fixant des limites d'utilisation, avec essai gratuit, renouvellements, coupons et facturation automatique.",
+                        li4: "Contrôle d'accès à deux niveaux, rôles (Spatie Permission) et fonctionnalités du forfait souscrit, appliqué côté backend et interface.",
+                        li5: "Modules d'adhésions, événements à capacité limitée, check-in par QR, pass de réservation en PDF, avis et rapports exportables en Excel/CSV.",
+                        li6: "API REST versionnée avec Sanctum et documentation automatique, Google OAuth, journal d'audit, tâches planifiées et SEO technique (sitemap, Open Graph, JSON-LD).",
+                        li7: "Environ 540 tests automatisés PHPUnit couvrant les réservations, la disponibilité, les paiements et les permissions."
+                    },
                     sub1: {
                         date: 'Mai 2026 - Présent',
                         li1: "Plateforme de réservation d'excursions et de transferts pour les Caraïbes, développée avec Laravel 10.",
