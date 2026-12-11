@@ -536,6 +536,11 @@
             if (typeof value === 'string') el.setAttribute('aria-label', value);
         });
 
+        // Enlaces al CV en PDF: cambia el sufijo _xx.pdf según el idioma
+        document.querySelectorAll('[data-cv-pdf]').forEach(function (el) {
+            el.setAttribute('href', el.getAttribute('href').replace(/_[a-z]{2}\.pdf$/, '_' + lang + '.pdf'));
+        });
+
         document.querySelectorAll('.lang-option').forEach(function (opt) {
             opt.classList.toggle('active', opt.getAttribute('data-lang') === lang);
         });
